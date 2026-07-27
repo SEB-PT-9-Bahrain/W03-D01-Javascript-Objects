@@ -79,3 +79,41 @@ const allTeachers =
 // BONUS: print all the languages the teachers speak like follows (Hint: Nested loops):
 // "I am [teacherName] and I am from [country] and I speak these languages:"
 
+const newStudent = {
+    studentName: 'Mohammad',
+    sayHi: function(){
+        console.log('Hello Class  I am Mohammad')
+    }
+}
+
+newStudent.sayHi()
+
+
+
+const bankAccount = {
+    owner: 'Waleed',
+    balance: 75000,
+    withdraw: function(amount){
+        bankAccount.balance -= amount
+    }
+}
+
+bankAccount.withdraw(100)
+console.log(bankAccount)
+
+
+
+const myNums = [1,2,3]
+
+myNums.pop()
+myNums.push(10)
+
+
+console.log(myNums.length)
+
+console.log('Sayed Hamed'.toUpperCase())
+
+
+bankAccount.deposit = function(amount){
+    bankAccount.balance += amount
+}
