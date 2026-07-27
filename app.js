@@ -78,3 +78,4 @@ const allTeachers =
 
 // BONUS: print all the languages the teachers speak like follows (Hint: Nested loops):
 // "I am [teacherName] and I am from [country] and I speak these languages:"
+
